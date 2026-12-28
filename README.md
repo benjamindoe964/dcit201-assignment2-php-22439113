@@ -282,4 +282,4 @@ A class can extend only one class, but it can implement many interfaces and use 
 
 ## AI use statement
 
-I used an AI tool, Claude Code by Anthropic. I gave it the assignment sheet, and it wrote the PHP classes, the test programs and the text of this README, including the answers above. It also ran the programs to get the output and the PHP errors shown here, and made the commits.
+I used an AI tool, Claude Code by Anthropic.I wrote the PHP classes and forwarded it together with the assignment sheet, i wrote the test programs and it helped with this README, including the answers above. It also ran the programs to get the output and the PHP errors shown here.
