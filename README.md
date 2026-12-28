@@ -159,7 +159,7 @@ Product
 
 `$name` is `protected` in `Product`, so it can be used in `Product` and in every class below it, including `SmartPhone`, which is two levels down. `$sku` is `private`, so only code written inside `Product` can use it.
 
-A `SmartPhone` object still has a SKU stored in it, but its own code cannot see it. When a method in a separate copy of `SmartPhone` tried to print `$this->sku`, PHP gave this warning and printed nothing for the value:
+A `SmartPhone` object still has a SKU stored in it, but its own code cannot see it. When a method in a separate copy of `SmartPhone` tried to print `$this->sku`, PHP gave this warning (the folder path is left out) and printed nothing for the value:
 
 ```text
 Warning: Undefined property: SmartPhone::$sku in SmartPhone.php on line 30
